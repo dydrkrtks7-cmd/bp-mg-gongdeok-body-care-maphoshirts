@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://gongdeok-body-care.namanavi.com/sitemap.xml
+
+Sitemap: https://gongdeok-body-care.maphoshirts.space/sitemap.xml
+Sitemap: https://gongdeok-body-care.maphoshirts.space/sitemap-pages.xml
